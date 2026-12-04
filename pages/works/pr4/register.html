@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+</head>
+<body>
+
+    <header>
+        <h1>Название сайта</h1>
+        <nav>
+            <a href="login.html">Вход</a> | 
+            <a href="register.html">Регистрация</a>
+        </nav>
+        <hr>
+    </header>
+
+       <h2>Форма регистрации</h2>
+    <form action="#" method="post"><!--форма, сервер куда уйдут данные(сюда же), скртный-->
+        <p>
+            <label for="surname">Фамилия:</label><!--подпись, связка подписи с полем ввода-->
+
+            <input type="text" id="surname" name="surname" required><!--поле ввода, уник имя для поля связи с label, имя для данных, обяз-->
+        </p>
+        <p>
+            <label for="name">Имя:</label>
+
+            <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+            <label for="patronymic">Отчество:</label>
+
+            <input type="text" id="patronymic" name="patronymic">
+        </p>
+        <p>
+            <label for="email">Email:</label>
+
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="reg_password">Пароль:</label>
+
+            <input type="password" id="reg_password" name="reg_password" required><!--звездочки-->
+        </p>
+        <p>
+            <label for="birthdate">Дата рождения:</label>
+
+            <input type="date" id="birthdate" name="birthdate" required><!--календарь-->
+        </p>
+        <p>
+            <label for="confirm_password">Подтверждение пароля:</label>
+
+            <input type="password" id="confirm_password" name="confirm_password" required>
+        </p>
+        <p>
+            <!-- Чекбокс согласия на обработку данных -->
+            <input type="checkbox" id="agree" name="agree" required><!--квадр с галочкой-->
+            <label for="agree">Согласен на обработку персональных данных</label>
+        </p>
+        <button type="submit">Зарегистрироваться</button><!--кнопка зарегат-->
+    </form>
+
+    <hr>
+    <footer>
+        <p>© 2026 Все права защищены.</p>
+    </footer>
+
+</body>
+</html>

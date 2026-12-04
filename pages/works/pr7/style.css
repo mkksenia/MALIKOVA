@@ -1,0 +1,86 @@
+.p1 {
+    text-align: center;
+}
+
+.p2 {
+    text-indent: 40px; /*отступ строки*/
+}
+
+.p3 {
+    line-height: 2; /*межстрочный интервал*/
+}
+
+.v-align {
+    vertical-align: super; /*приподнятие текста*/
+    font-size: 0.8;
+}
+
+.p5 {
+    word-spacing: 10px; /*растояние между словами*/
+}
+
+.p6 {
+    letter-spacing: 2px; /*расстояние между буквами*/
+}
+
+.p7 {
+    white-space: nowrap; /*перенос строки*/
+}
+
+.p8 {
+    text-transform: uppercase; /*регистр заглавные*/
+}
+
+.p9 {
+    text-decoration: line-through; /*линия к тексту*/
+}
+
+.p10 {
+    quotes: "«" "»";
+}
+
+#p11 {
+    font-family: "Times New Roman", serif;
+}
+
+#p12 {
+    font-style: italic; /*курсив*/
+}
+
+#p13 {
+    font-variant: small-caps; /*малень заглавные*/
+}
+
+#p14 {
+    font-weight: bold; /*жирный шрифт*/
+}
+
+#p15 {
+    font-size: 20px;
+}
+
+#p16 {
+    color: rgb(0, 0, 255);
+}
+
+#p17 {
+    font: italic bold 14px/1.5 Times, serif; /*шорткат*/
+}
+
+#p18 {
+    direction: rtl; /* направление текста*/
+}
+
+#p19 {
+    unicode-bidi: bidi-override;/*перевернутый текст*/
+    direction: rtl;
+}
+
+#p20 {
+    tab-size: 8; /*табулияция, таб*/
+    -moz-tab-size: 8;
+}
+
+#p21 {
+    text-shadow: 2px 2px 4px #888;
+}

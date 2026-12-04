@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лекция 4. Формы</title>
+</head>
+
+<body>
+
+    <form method="post" action="../admin/add_story.php">
+
+        <input type="text" name="txtName" size="10" maxlength="5" value="Текст по умолчанию">
+        <input type="password" name="txtPass" size="10" maxlength="5">
+        <input type="number" name="age">
+        <input name="email" type="hidden" value="spam@nospam.ru">
+
+        <input name="mycolor" type="checkbox" value="red" checked>
+        <label>Красный (выбран по умолчанию)</label>
+
+        <input name="mycolor" type="checkbox" value="blue">
+        <label>Синий</label>
+
+        <input name="mycolor" type="checkbox" value="black">
+        <label>Черный</label>
+
+        <input name="myradio" type="radio" value="white">
+        <label>Белый</label>
+
+        <input name="myradio" type="radio" value="green" checked>
+        <label>Зеленый (выбран по умолчанию)</label>
+
+        <input name="myradio" type="radio" value="blue">
+        <label>Синий</label>
+
+        <input type="reset" name="Reset" value="Очистить форму">
+        <input type="submit" value="отправить заявку">
+        
+        <select name="mylist" size="3" multiple>
+            <option value="1">Первый элемент списка</option>
+            <option value="2">Второй элемент списка</option>
+        </select>
+
+        <select>
+            <optgroup label="Цвет">
+                <option value="c1">Апельсиновый</option>
+                <option value="c2">Лимонный</option>
+                <option value="c3">Персиковый</option>
+            </optgroup>
+            <optgroup label="Тон">
+                <option value="s1">Светлый</option>
+                <option value="s2">Нормальный</option>
+                <option value="s3">Темный</option>
+            </optgroup>
+        </select>
+
+        <textarea name="txtArea" cols="15" rows="10" readonly>Текст, который изначально будет отображен в многострочном поле ввода и который нельзя изменять, т.к. указан атрибут readonly</textarea>
+
+        <fieldset>
+            <legend>Программное обеспечение (заголовок рамки)</legend>
+            Текст, который будет помещен внутри рамки.
+        </fieldset>
+
+        <label for="comments">Когда вы последний раз летали на самолете?</label>
+        <textarea id="comments"></textarea>
+
+        <label>Кошка<input id="cat" type="checkbox"></label>
+
+        <button type="submit">Отправить</button>
+
+    </form>
+
+
+    <form enctype="multipart/form-data" action="upload.php" method="post">
+            Загрузить файл: <input name="my_file" type="file">
+            <input type="submit" value="Отправить">
+    </form>
+
+</body>
+</html>

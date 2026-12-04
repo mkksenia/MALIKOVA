@@ -1,0 +1,16 @@
+table {
+    border-collapse: collapse; /*двойные рамки*/
+}
+
+td {
+    border: 1px solid black; 
+    padding: 15px; /*внутрен отступ*/
+    text-align: center; /*выравн текст*/
+    font-size: 20px;/*размер шрифта*/
+}
+
+.td1, .td8, .td15, .td17, .td24 { background: #e67f7f; } /*. обращ ко всем с таким class*/
+.td2, .td9, .td11, .td18, .td25 { background: #c5a276; } 
+.td3, .td6, .td13, .td20, .td22 { background: #cfd189; } 
+.td4, .td7, .td14, .td16, .td23 { background: #99d38e; } 
+.td5, .td10, .td12, .td19, .td21 { background: #8bbfc4; } 

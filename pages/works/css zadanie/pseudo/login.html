@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход</title>
+    <style>
+        body {
+            background-color: #88c530;
+            display: flex; /*тип отображения*/
+            justify-content: center; /*центрир*/
+            align-items: center; /*вырав по верт*/
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .login-box {
+            background-color: white;
+            padding: 30px;
+            width: 300px;
+            text-align: center; /*выврн текста*/
+        }
+        h2 { color: #88c530; }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box; /*padding не увеличивал ширину */
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #88c530;
+            color: white;
+            border: none;
+            font-weight: bold; /*жирн текст*/
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>MEMBER LOGIN</h2>
+        <p style="font-size: 12px; color: gray;">Lost your ID or password?</p>
+        
+            <form>
+            <input type="text" placeholder="Customer ID">
+            <input type="password" placeholder="Password">
+            <button type="button">LOGIN</button>
+        </form>
+        
+        <p style="font-size: 12px;">Don't have an account? <a href="#" style="color: #769b43;">Open an account</a></p>
+    </div>
+</body>
+</html>

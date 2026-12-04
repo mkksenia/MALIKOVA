@@ -1,0 +1,15 @@
+ul {
+    list-style: none; /*точки маркеры*/
+    padding: 0;       /*внеш отступ*/
+    margin: 0;        /*внут отступ*/
+}
+
+li {
+    display: inline-block; /*тип отображ,элементы встают стр*/
+    padding: 10px;         
+    background: black;     /*фон*/
+    color: white;          
+    font-family: Arial, Helvetica, sans-serif;
+    margin-right: 5px;     /*отступ*/
+    cursor: pointer;       /* курсор рука*/
+}
