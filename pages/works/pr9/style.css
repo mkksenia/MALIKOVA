@@ -1,0 +1,84 @@
+/* задача 1 */
+.line li {
+    display: inline-block;
+    background-color: #d69fa6;
+    color: rgb(0, 0, 0);
+    padding: 5px 15px;
+    margin-right: 10px;
+    list-style: none; 
+}
+
+/* задача 2 */
+.links a {
+    display: block;
+    background-color: #0000cc;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    margin-bottom: 5px;
+    width: 150px;
+}
+
+/* задача 3 */
+.blocks div {
+    display: inline-block; 
+    background-color: #cc0000;
+    color: rgb(0, 0, 0);
+    padding: 5px 10px;
+    margin-right: 5px;
+    margin-top: 10px;
+}
+
+/* задача 4 */
+.blocks .non {
+    display: none; 
+}
+
+/* задача 5 */
+.links-markers {
+    margin-top: 20px;
+}
+
+.links-markers a {
+    display: block; 
+    background-color: #000000; 
+    color: #cccccc; 
+    text-decoration: none; 
+    padding: 10px 15px;
+    width: 250px; 
+    border-bottom: 1px solid #333; 
+    font-family: Arial, sans-serif;
+    text-decoration: underline;
+}
+
+/* задача 6 */
+.post1, .post2 {
+    background-color: #930303;
+    color: white;
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 600px; 
+    overflow: hidden; 
+}
+
+.post1 .image {
+    float: left; 
+    width: 80px;
+    height: 80px;
+    background-image: url('weather-sun.jpg'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 15px;
+    background-color: white; 
+}
+
+.post2 .image {
+    float: right; 
+    width: 80px;
+    height: 80px;
+    background-image: url('weather-blizzard.jpg'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-left: 15px;
+    background-color: white;
+}
